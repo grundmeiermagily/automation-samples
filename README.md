@@ -10,4 +10,4 @@ Three small projects you can inspect with fictional data. Each download includes
 
 The PDF sample handles English text-based files. The cashbook was tested in Microsoft Excel 16.0. All three examples run locally.
 
-For a question about a sample, open a repository issue with the sample name and a fictional input that illustrates your question.
+Have a document or spreadsheet task like one of these samples? [Request a project quote / 提交项目询价](https://github.com/grundmeiermagily/automation-samples/issues/new?template=project-inquiry.yml). The form is public. Please use fictional examples and keep customer files private.

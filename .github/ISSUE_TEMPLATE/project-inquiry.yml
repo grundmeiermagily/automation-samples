@@ -1,0 +1,33 @@
+name: "Request a project quote / 项目询价"
+description: "Describe a document or spreadsheet task for a quote. / 描述文档或表格需求，获取报价。"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use a generic title and fictional examples only. Keep customer files, screenshots, file links and personal information out of the title, answers and comments.
+
+        这条询盘会公开显示。标题请用通用描述，举例时只用虚构内容。请勿在标题、回答或评论中上传客户文件、贴截图或文件链接，或填写个人信息。
+  - type: input
+    id: task
+    attributes:
+      label: "What do you need done? / 想处理什么？"
+      description: "Describe the input and what you do by hand today. / 请说明输入格式和现在需要手工完成的步骤。"
+      placeholder: "e.g. Match English text PDFs to filenames in an Excel list."
+    validations:
+      required: true
+  - type: input
+    id: volume
+    attributes:
+      label: "How much work is there? / 大约有多少？"
+      description: "Estimate the number of files or rows, layout variants and frequency. / 请估计文件或行数、版式种类，以及处理频率。"
+      placeholder: "e.g. About 40 PDFs per month, all in one layout."
+    validations:
+      required: true
+  - type: input
+    id: output
+    attributes:
+      label: "What should the result look like? / 希望拿到什么结果？"
+      description: "Name the deliverable and one detail you would check. / 请说明交付格式，以及验收时会核对的一点。"
+      placeholder: "e.g. One Excel row per filename, with a review note for missing dates."
+    validations:
+      required: true
