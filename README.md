@@ -11,4 +11,6 @@ Four automation samples you can try locally with fictional data. The first three
 
 The PDF sample handles English text-based files. The cashbook was tested in Microsoft Excel 16.0.
 
-Have a document or spreadsheet task like one of these samples? [Request a project quote / 提交项目询价](https://github.com/grundmeiermagily/automation-samples/issues/new?template=project-inquiry.yml). The form is public. Please use fictional examples and keep customer files private.
+For a quote, [describe your workflow privately / 私密询价（免登录）](https://forms.gle/CK3wnYtMh11Lqavw9). Include a reply email and the steps you want to automate. Use fictional examples and keep customer files private.
+
+You can also [open a public GitHub inquiry / 公开询价](https://github.com/grundmeiermagily/automation-samples/issues/new?template=project-inquiry.yml). GitHub sign-in is required.
