@@ -1,6 +1,6 @@
 # Document and spreadsheet automation samples
 
-Four automation samples you can try locally with fictional data. The first three include a working Excel file.
+Try these five automation samples locally with fictional data.
 
 | Sample | What to try |
 | --- | --- |
@@ -8,6 +8,7 @@ Four automation samples you can try locally with fictional data. The first three
 | [Sales and expense cashbook](samples/cashbook.xlsx) | Open the Monthly sheet, then add a USD 125.50 expense dated in March of the sample year on the Expenses sheet. The March net should fall from USD 1,696.00 to USD 1,570.50. The workbook uses Excel tables and formulas. |
 | [询价邮件生成 Excel 报价单](samples/rfq-to-excel.zip) | 打开样单，核对两项商品的演示合计 812.00 元。压缩包内含一封虚构询价邮件和 Python 脚本，可在本地重新生成报价单。样品处理固定格式的邮件正文。 |
 | [Gumroad sales into Airtable](samples/gumroad-airtable/) | Replay a sale and simulate a lost response after the destination writes the second order. The local test reads the two records back and checks that their IDs stayed the same. |
+| [Supplier statement reconciliation](samples/supplier-reconciliation.xlsx) | Trace a USD 60 closing difference to a USD 40 opening difference and USD 20 in January activity. Compare the supplier and AP rows for invoice `INV-217` to see why its duplicate reference needs review. |
 
 The PDF sample handles English text-based files. The cashbook was tested in Microsoft Excel 16.0.
 
