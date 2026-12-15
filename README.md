@@ -103,6 +103,15 @@ The supplier lists `INV-217` twice at US$230 each. AP lists it once. Keep all th
 This example checks rows 9–13 on each source sheet. Appended rows fall outside the formulas. “Matched” means one entry per side with the same reference, document type and signed amount. Dates are not compared. For a pilot, we agree on the cutoff and how to handle reused references before matching.  
 示例只核对两张来源表各自的第 9–13 行，追加行不会自动计入。两边参考号各出现一次、单据类型和带符号金额一致时，示例显示“Matched”，不比较日期。试单前先约定截账日和参考号重复时的处理方式。
 
+**[Both balances agree. What still needs review? · 期末余额相同，为什么还要查单据？](samples/zero-gap/)**  
+In a separate example, both sides close at US$1,130. An extra US$230 invoice line offsets a US$230 credit missing from AP. Check the invoice and the credit memo separately.  
+另一组模拟账目中，双方期末均为 1,130 美元。供应商多列一条 230 美元的发票明细，应付账上却找不到同额贷项。两项正好抵消，仍要分别核查。
+
+[Ask about your reconciliation · 询问对账报价](https://forms.gle/CK3wnYtMh11Lqavw9)  
+Example · 询价示例  
+“January, USD, 42 supplier rows and 38 AP rows. Please flag repeated invoice numbers and unmatched credits.”  
+“1 月，美元，供应商账单 42 行、应付明细 38 行。请标出重复发票号和未匹配的贷项。”
+
 ## More samples · 其他样例
 
 | Sample 样例 | What to check 核对方法 |
