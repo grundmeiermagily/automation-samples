@@ -98,7 +98,10 @@ The supplier lists `INV-217` twice at US$230 each. AP lists it once. Keep all th
 
 </details>
 
-[Open the Excel sample · 查看对账工作簿](samples/supplier-reconciliation.xlsx)
+[Open the January example · 查看 1 月对账示例](samples/supplier-reconciliation.xlsx)
+
+This example checks rows 9–13 on each source sheet. Appended rows fall outside the formulas. “Matched” means one entry per side with the same reference, document type and signed amount. Dates are not compared. For a pilot, we agree on the cutoff and how to handle reused references before matching.  
+示例只核对两张来源表各自的第 9–13 行，追加行不会自动计入。两边参考号各出现一次、单据类型和带符号金额一致时，示例显示“Matched”，不比较日期。试单前先约定截账日和参考号重复时的处理方式。
 
 ## More samples · 其他样例
 
