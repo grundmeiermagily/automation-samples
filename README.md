@@ -104,7 +104,7 @@ The supplier lists `INV-217` twice at US$230 each. AP lists it once. Keep all th
 
 | Sample 样例 | What to check 核对方法 |
 | --- | --- |
-| [PDF to Excel · PDF 清单](samples/pdf-manifest.zip) | Compare `ridge.pdf` with its row in `result.xlsx`. Two effective dates appear, so the date stays blank and both candidates are listed. Includes eight English text PDFs, a manifest and Python source. 英文文本 PDF 出现两个生效日期时，保留两个候选值。 |
+| [PDF to Excel · PDF 清单](samples/pdf-manifest.zip) · [中文复验步骤](samples/pdf-manifest.md) | Compare `ridge.pdf` with its row in `result.xlsx`. Two effective dates appear, so the date stays blank and both candidates are listed. Includes eight English text PDFs, a manifest and Python source. 英文文本 PDF 出现两个生效日期时，保留两个候选值。 |
 | [Sales and expenses · 收支账本](samples/cashbook.xlsx) | Open Monthly. Add a USD 125.50 expense in March of the sample year on Expenses. March net falls from USD 1,696.00 to USD 1,570.50. Uses tables and formulas tested in Microsoft Excel 16.0. 新增支出后核对月度净额。 |
 | [Gumroad → Airtable · 销售同步](samples/gumroad-airtable/) | Replay a sale and simulate a lost response after the second order is written. The local test reads back both records and checks that their IDs are unchanged. 本地模拟重复推送和回执丢失，核对两条记录的编号。 |
 
