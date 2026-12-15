@@ -5,8 +5,8 @@ See which orders to keep, which prices need confirmation and why a supplier bala
 可交付订单清洗表、询价报价单和供应商对账表，保留冲突记录，列明待核原因。
 
 **[Request a quote privately · 私密询价（免登录）](https://forms.gle/CK3wnYtMh11Lqavw9)**  
-Leave a reply email and describe one manual step. Use fictional examples only.  
-请填写回复邮箱和希望自动化的步骤。首次只需举一个虚构例子，请勿提交客户资料。
+Include a reply email, the task and the approximate row or file count. Use fictional examples only.  
+请填写回复邮箱、希望自动化的步骤和大致行数或文件数。请用虚构示例，勿发客户资料。
 
 ## Three examples · 三个核对实例
 
@@ -15,14 +15,27 @@ These three examples use fictional data and AI-assisted code. Before a pilot, we
 
 ### 1. Keep legitimate order lines · 避免误删
 
-Order `00000020` contains the same product twice. Line 2 stays because it is a separate purchase line. Line 1 has conflicting amounts, so both amounts stay for review.
+**Order cleanup pilot · 订单清洗试单 · US$75 estimate / 参考价 75 美元**  
+One UTF-8 CSV with up to 10,000 CNY order lines. You receive a cleaned CSV and an exception log. We confirm the column layout, matching rules and final price before work begins.  
+一份 UTF-8 CSV，最多 1 万条人民币订单明细。交付清洗表和异常清单，均为 CSV。开工前确认表头、去重规则及最终报价。
 
-| Line 明细行 | Amount 金额 | Result 处理结果 |
-| --- | ---: | --- |
-| 1 | ¥20.41 | Keep for review · 保留待核 |
-| 2 | ¥20.58 | Keep as a separate line · 独立明细 |
-| 1 | ¥20.41 | Remove the exact copy · 仅移除副本 |
-| 1 | ¥20.68 | Keep for review · 保留待核 |
+We match by channel, order ID and line ID. We remove a copy only when the other fields and the amount in fen also match.  
+按渠道、订单号和明细行号匹配。其他字段和换算到分的金额均一致时，才移除副本。
+
+| Source row 源行 | Order 订单号 | Line 明细行 | Amount 原金额 | Result 处理结果 |
+| ---: | --- | ---: | ---: | --- |
+| 1 | `00000020` | 1 | 2,041 分 | Review with row 4 · 金额冲突 |
+| 2 | `00000020` | 2 | ¥20.58 | Keep · 同一商品的另一条明细 |
+| 3 | `00000020` | 1 | 2,041 分 | Remove copy of 1 · 完全重复 |
+| 4 | `00000020` | 1 | 2,068 分 | Review with row 1 · 金额冲突 |
+| 5 | `00000000` | 2 | ¥0.18 | Keep · 保留 |
+| 6 | `00000000` | 2 | 18 分 | Remove copy of 5 · 元分等值 |
+| 7 | `00000165` | 3 | ¥12.345 | Review without rounding · 保留原值待核 |
+
+[7 sample rows · 原始数据](samples/order-audit/raw.csv) → [5 retained · 清洗结果](samples/order-audit/clean.csv) · [Exception log · 异常清单](samples/order-audit/exceptions.csv)
+
+Only rows 2 and 5 count toward the confirmed total of **¥20.76**. The exception log links removed copies to the source rows kept.  
+按数据行计，只有第 2 行和第 5 行计入已确认金额，共 **20.76 元**。第 1、4、7 行仍在清洗表中，待人工核对。
 
 The [Excel summary](samples/order-check.xlsx) covers a 500,000-row test. It shows 17,000 copies removed and 483,000 rows retained, including 8,400 flagged for review. The workbook contains the totals and four example rows.  
 同款商品按明细行区分。50 万行模拟测试仅覆盖去重、元分换算和异常标记。下载表内含汇总和四条示例明细。
