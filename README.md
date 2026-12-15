@@ -62,8 +62,8 @@ The [editable quote](samples/quote-review.xlsx) totals **¥812.00** for 24 folde
 
 </details>
 
-The [email-to-Excel ZIP](samples/rfq-to-excel.zip) includes a fictional email and Python script. Run it locally to reproduce the ¥812.00 quote from a fixed-format email body.  
-压缩包仅演示固定格式邮件正文，附件核对结果见上方工作簿。
+The [email-to-Excel ZIP](samples/rfq-to-excel.zip) handles fixed-format text only. If you downloaded it before the Dec 15 fix, replace it. Indent the second product line and the total stays **¥812.00**. Repeat the line and the script stops for review before writing a quote.  
+请重新下载 12 月 15 日修订的纯文本样包。把第二项缩进，合计仍为 **812 元**。复制一行同型号商品，程序会提示复核并停止出单。附件核对结果见上方工作簿。
 
 ### 3. Explain a supplier balance · 供应商对账
 
