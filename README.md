@@ -67,8 +67,38 @@ The [email-to-Excel ZIP](samples/rfq-to-excel.zip) includes a fictional email an
 
 ### 3. Explain a supplier balance · 供应商对账
 
-The [supplier reconciliation workbook](samples/supplier-reconciliation.xlsx) traces a **USD 60** closing difference to USD 40 at opening and USD 20 in January activity. Compare invoice `INV-217` on the supplier statement and accounts payable ledger to review the repeated reference.  
-期末差额 60 美元中，40 美元来自期初，20 美元来自 1 月发生额。重复发票号需逐笔核对。
+**US$50 pilot estimate · 试单参考价 50 美元**  
+One supplier, one month, one currency. Up to 100 transaction rows across the supplier statement and the accounts payable (AP) export combined. You get an Excel reconciliation, a list of differences and suggested follow-up checks.  
+一家供应商、一个月、一个币种，两张表合计最多 100 条明细。交付 Excel 对账表、差异清单和核查建议。
+
+[Request a private quote · 私密询价](https://forms.gle/CK3wnYtMh11Lqavw9) · Include the month, currency and approximate row count for each file. No records needed.  
+请说明月份、币种和两张表各有多少行，无需提供原始账目。
+
+**Why is the supplier balance US$60 higher? · 为什么供应商余额多了 60 美元？**
+
+| January example · 模拟数据 (USD) | Supplier 供应商 | AP 应付账款 | Supplier − AP 差额 |
+| --- | ---: | ---: | ---: |
+| Opening 期初 | 2,040 | 2,000 | +40 |
+| January activity 1 月净发生额 | +1,100 | +1,080 | +20 |
+| **Closing 期末** | **3,140** | **3,080** | **+60** |
+
+The supplier lists `INV-217` twice at US$230 each. AP lists it once. Keep all three entries until the original invoices confirm whether both charges are valid.  
+同一发票号在供应商账上出现两次，应付账上出现一次，每笔 230 美元。先保留三笔记录，调取发票原件核实。
+
+<details>
+<summary>How five differences net to US$20 · 查看 5 项差异如何合计为 20 美元</summary>
+
+| Reference 参考号 | Supplier − AP (USD) | Next check 核查建议 |
+| --- | ---: | --- |
+| `PAY-022` | −20 | Compare payment allocations · 核对付款分配 |
+| `CR-004` | −60 | Check for an unposted credit · 查应付账是否有待入账的贷项 |
+| `INV-410` | −140 | Confirm statement cut-off · 核实对账单截止日 |
+| `INV-217` | +230 | Compare invoice originals · 核对两笔发票原件 |
+| `CR-011` | +10 | Ask when the supplier recorded the credit · 确认供应商贷项入账时间 |
+
+</details>
+
+[Open the Excel sample · 查看对账工作簿](samples/supplier-reconciliation.xlsx)
 
 ## More samples · 其他样例
 
