@@ -1,9 +1,11 @@
-name: "Request a project quote / 项目询价"
-description: "Describe a document or spreadsheet task for a quote. / 描述文档或表格需求，获取报价。"
+name: "Public project inquiry / 公开询价"
+description: "Anyone can read your question. Use fictional data only. / 内容公开，仅用虚构示例。"
 body:
   - type: markdown
     attributes:
       value: |
+        **[Request a private quote / 私密询价（免登录）](https://forms.gle/CK3wnYtMh11Lqavw9)** — use the form if you want an email reply. 如需邮件答复，请使用私密表单。
+
         This issue is public. Use a generic title and fictional examples only. Keep customer files, screenshots, file links and personal information out of the title, answers and comments.
 
         这条询盘会公开显示。标题请用通用描述，举例时只用虚构内容。请勿在标题、回答或评论中上传客户文件、贴截图或文件链接，或填写个人信息。
