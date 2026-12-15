@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "name": "local-supplier-pack-checks",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/box": "0.1.2",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/core": "6.2.4",
+    "@knolo/tools": "0.2.2"
+  }
+}

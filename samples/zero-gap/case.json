@@ -1,0 +1,24 @@
+{
+  "description": "Fictional supplier statement and accounts payable detail for January 2026",
+  "supplierName": "Ternwake Office Materials (fictional)",
+  "period": "2026-01",
+  "currency": "USD",
+  "supplier": {
+    "openingCents": 100000,
+    "reportedClosingCents": 113000,
+    "rows": [
+      { "sourceId": "ST-01", "reference": "INV-17", "kind": "invoice", "amountCents": 23000 },
+      { "sourceId": "ST-02", "reference": "INV-17", "kind": "invoice", "amountCents": 23000 },
+      { "sourceId": "ST-03", "reference": "CR-06", "kind": "credit", "amountCents": -23000 },
+      { "sourceId": "ST-04", "reference": "PAY-22", "kind": "payment", "amountCents": -10000 }
+    ]
+  },
+  "ap": {
+    "openingCents": 100000,
+    "reportedClosingCents": 113000,
+    "rows": [
+      { "sourceId": "AP-01", "reference": "INV-17", "kind": "invoice", "amountCents": 23000 },
+      { "sourceId": "AP-02", "reference": "PAY-22", "kind": "payment", "amountCents": -10000 }
+    ]
+  }
+}

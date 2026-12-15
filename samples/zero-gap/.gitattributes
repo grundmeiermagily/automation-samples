@@ -1,0 +1,3 @@
+* text eol=lf
+*.v5 binary
+*.receipt.json -text
