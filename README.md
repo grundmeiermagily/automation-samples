@@ -15,7 +15,7 @@ Include a reply email, the task and the approximate row or file count. Use ficti
 
 **一份 UTF-8 CSV，限 1–500 条人民币订单明细，按上方样例的列名和顺序提供。** 交付两份 CSV，清洗表保留原始行号，异常清单标出移除的副本和待核原因。按渠道、订单号、明细行号匹配，其他字段相同且金额换算到分后完全一致才去重。缺少匹配字段、金额冲突或有不足一分的尾数时，保留记录待核。
 
-[公开询价，只需补行数（需登录 GitHub）](https://github.com/grundmeiermagily/automation-samples/issues/new?template=project-inquiry.yml&title=%E8%AE%A2%E5%8D%95%E6%9F%A5%E9%87%8D%E8%AF%A2%E4%BB%B7%EF%BC%88500%20%E8%A1%8C%E4%BB%A5%E5%86%85%EF%BC%89&task=%E6%A0%B8%E5%AF%B9%E4%B8%80%E4%BB%BD%E4%BA%BA%E6%B0%91%E5%B8%81%E8%AE%A2%E5%8D%95%20CSV%EF%BC%8C%E6%89%BE%E5%87%BA%E9%87%8D%E5%A4%8D%E8%A1%8C%E5%92%8C%E5%90%8C%E4%B8%80%E6%98%8E%E7%BB%86%E7%9A%84%E9%87%91%E9%A2%9D%E5%86%B2%E7%AA%81%E3%80%82&output=%E4%B8%A4%E4%BB%BD%20CSV%EF%BC%8C%E6%B8%85%E6%B4%97%E7%BB%93%E6%9E%9C%E5%92%8C%E5%BC%82%E5%B8%B8%E6%B8%85%E5%8D%95%E3%80%82%E8%AF%B7%E5%85%88%E7%A1%AE%E8%AE%A4%E6%98%AF%E5%90%A6%E9%80%82%E7%94%A8%2049%20%E5%85%83%E8%AF%95%E5%8D%95%E3%80%82) · [私密询价（免登录）](https://forms.gle/CK3wnYtMh11Lqavw9)  
+[公开询价，只需补行数（需登录 GitHub）](https://github.com/grundmeiermagily/automation-samples/issues/new?template=project-inquiry.yml&title=%E8%AE%A2%E5%8D%95%E6%9F%A5%E9%87%8D%E8%AF%A2%E4%BB%B7%EF%BC%88500%20%E8%A1%8C%E4%BB%A5%E5%86%85%EF%BC%89&task=%E6%A0%B8%E5%AF%B9%E4%B8%80%E4%BB%BD%E4%BA%BA%E6%B0%91%E5%B8%81%E8%AE%A2%E5%8D%95%20CSV%EF%BC%8C%E6%89%BE%E5%87%BA%E9%87%8D%E5%A4%8D%E8%A1%8C%E5%92%8C%E5%90%8C%E4%B8%80%E6%98%8E%E7%BB%86%E7%9A%84%E9%87%91%E9%A2%9D%E5%86%B2%E7%AA%81%E3%80%82&output=%E4%B8%A4%E4%BB%BD%20CSV%EF%BC%8C%E6%B8%85%E6%B4%97%E7%BB%93%E6%9E%9C%E5%92%8C%E5%BC%82%E5%B8%B8%E6%B8%85%E5%8D%95%E3%80%82%E8%AF%B7%E5%85%88%E7%A1%AE%E8%AE%A4%E6%98%AF%E5%90%A6%E9%80%82%E7%94%A8%2049%20%E5%85%83%E8%AF%95%E5%8D%95%E3%80%82) · [私密询价（免登录，已填查重范围）](https://docs.google.com/forms/d/e/1FAIpQLSfK-Nvmoy2nEWTbrg8WwssN9u4y6TGSiT0ow5KSJ6Dr5_sBNQ/viewform?usp=pp_url&entry.1151935546=%E5%92%A8%E8%AF%A2%2049%20%E5%85%83%E8%AE%A2%E5%8D%95%E6%9F%A5%E9%87%8D%E8%AF%95%E5%8D%95%E6%98%AF%E5%90%A6%E9%80%82%E7%94%A8%E3%80%82%E8%AF%95%E5%8D%95%E8%8C%83%E5%9B%B4%E4%B8%BA%E4%B8%80%E4%BB%BD%E4%BA%BA%E6%B0%91%E5%B8%81%E8%AE%A2%E5%8D%95%20CSV%EF%BC%8C%E6%9C%80%E5%A4%9A%20500%20%E8%A1%8C%EF%BC%8C%E6%A0%B8%E5%AF%B9%E9%87%8D%E5%A4%8D%E6%98%8E%E7%BB%86%E5%92%8C%E9%87%91%E9%A2%9D%E5%86%B2%E7%AA%81%E3%80%82)  
 私密询价可写“订单查重，约 300 行，有明细行号”。先确认表头和规则再接单。询价时请勿上传文件或填写客户信息。正式处理前，姓名、电话和地址请用一致的代号替换。
 
 ## Three examples · 三个核对实例
@@ -81,7 +81,7 @@ The [email-to-Excel ZIP](samples/rfq-to-excel.zip) handles fixed-format text onl
 One supplier, one month, one currency. Up to 100 transaction rows across the supplier statement and the accounts payable (AP) export combined. You get an Excel reconciliation, a list of differences and suggested follow-up checks.  
 一家供应商、一个月、一个币种，两张表合计最多 100 条明细。交付 Excel 对账表、差异清单和核查建议。
 
-[Request a private quote · 私密询价](https://forms.gle/CK3wnYtMh11Lqavw9) · Include the month, currency and approximate row count for each file. No records needed.  
+[Ask about the US$50 pilot · 询问 50 美元试单](https://docs.google.com/forms/d/e/1FAIpQLSfK-Nvmoy2nEWTbrg8WwssN9u4y6TGSiT0ow5KSJ6Dr5_sBNQ/viewform?usp=pp_url&entry.1151935546=Quote%20inquiry%3A%20would%20the%20US%2450%20supplier%20reconciliation%20pilot%20fit%3F%20Pilot%20scope%3A%20one%20supplier%2C%20one%20month%2C%20one%20currency%2C%20up%20to%20100%20rows%20across%20both%20files%20combined.) · Include the month, currency and approximate row count for each file. No records needed.  
 请说明月份、币种和两张表各有多少行，无需提供原始账目。
 
 **Why is the supplier balance US$60 higher? · 为什么供应商余额多了 60 美元？**
