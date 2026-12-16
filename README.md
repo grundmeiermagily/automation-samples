@@ -78,7 +78,7 @@ The [email-to-Excel ZIP](samples/rfq-to-excel.zip) handles fixed-format text onl
 ### 3. Explain a supplier balance · 供应商对账
 
 **US$50 pilot estimate · 试单参考价 50 美元**  
-One supplier, one month, one currency. Up to 100 transaction rows across the supplier statement and the accounts payable (AP) export combined. You get an Excel reconciliation, a list of differences and suggested follow-up checks.  
+One supplier, one month, one currency. Up to 100 transaction rows across the supplier statement and the accounts payable (AP) export combined. You get a supplier reconciliation workbook in Excel, a list of differences and suggested follow-up checks for manual review.  
 一家供应商、一个月、一个币种，两张表合计最多 100 条明细。交付 Excel 对账表、差异清单和核查建议。
 
 [Ask about the US$50 pilot · 询问 50 美元试单](https://docs.google.com/forms/d/e/1FAIpQLSfK-Nvmoy2nEWTbrg8WwssN9u4y6TGSiT0ow5KSJ6Dr5_sBNQ/viewform?usp=pp_url&entry.1151935546=Quote%20inquiry%3A%20would%20the%20US%2450%20supplier%20reconciliation%20pilot%20fit%3F%20Pilot%20scope%3A%20one%20supplier%2C%20one%20month%2C%20one%20currency%2C%20up%20to%20100%20rows%20across%20both%20files%20combined.) · Include the month, currency and approximate row count for each file. No records needed.  
