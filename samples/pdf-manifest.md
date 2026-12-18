@@ -32,6 +32,14 @@ python run_sample.py
 
 Two empty date cells need different follow-up. In R04 (`ridge.pdf`), page 1 contains both `2026-04-04` and `2026-04-14`. The workbook leaves the date blank and records both candidates and the page number so a reviewer can confirm the effective date. In R03 (`cove.pdf`), the source gives no effective date, so the reviewer needs to ask for it.
 
+**Result preview from `result.xlsx`** · Synthetic PDFs and the `Manifest` sheet.
+
+| Sample row | Effective date in Excel | PDF evidence and follow-up |
+| --- | --- | --- |
+| R03 `cove.pdf` · Review | Blank | Page 1 gives no effective date. Ask for the missing date. |
+| R04 `ridge.pdf` · Review | Blank | Page 1 lists `2026-04-04` and `2026-04-14`. Confirm which date applies. |
+| R02 `dune.pdf` · OK | `2026-02-18` | Page 1 gives that date. No date follow-up flagged. |
+
 [Download the sample ZIP and Python source](pdf-manifest.zip). It contains eight synthetic PDFs, a CSV manifest and a prebuilt workbook, `result.xlsx`. Open that workbook for a quick look at the `Manifest` and `Unlisted PDFs` sheets. To generate a fresh workbook, extract the ZIP, open a terminal in the folder containing `run_sample.py`, and run with Python 3.12.
 
 ```sh
@@ -48,3 +56,5 @@ python run_sample.py --output renamed.xlsx
 The new workbook should show 2 rows OK, 6 rows to review and 0 unlisted PDFs. Only R07 moves from Review to OK. The date cells for R03 and R04 stay blank.
 
 The script reads the existing text layer and expects the English labels `Document Title:`, `Policy Number:` and `Effective Date:` on the same line as their values, with dates in `YYYY-MM-DD` format. Scans need separate OCR and review. OpenAI Codex created the synthetic samples, wrote the scripts and ran the validation. The local script processes files with fixed rules and makes no AI calls.
+
+[Paid pilot scope and estimate · 试单范围与参考价](../README.md#pdf-manifest-review)

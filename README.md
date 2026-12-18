@@ -131,3 +131,13 @@ Example · 询价示例
 | [Gumroad → Airtable · 销售同步](samples/gumroad-airtable/) | Replay a sale and simulate a lost response after the second order is written. The local test reads back both records and checks that their IDs are unchanged. 本地模拟重复推送和回执丢失，核对两条记录的编号。 |
 
 [Public GitHub inquiry · 公开询价](https://github.com/grundmeiermagily/automation-samples/issues/new?template=project-inquiry.yml) requires GitHub sign-in. 内容公开，请勿发布客户资料或联系方式。
+
+### PDF manifest review
+
+**CNY 180 pilot.** Confirm layout and price first. Match up to 8 English PDFs with selectable text and identical layouts against a filename manifest. Excel lists title, policy number, effective date and exceptions. Values share a line with `Document Title:`, `Policy Number:` or `Effective Date:`. Dates use `YYYY-MM-DD`. Excludes scans, OCR and manual follow-up. OpenAI Codex wrote and tested the script. It runs locally without model calls.
+
+**试单参考价 ¥180，先确认版式和价格。** 按文件名清单核对最多 8 份版式相同、英文文字可复制的 PDF，交付 Excel，列出标题、保单号、生效日和异常备注。仅识别上述三个固定英文标签，标签须与字段值同一行，日期格式为 `YYYY-MM-DD`。不含扫描件、OCR 或人工追索。OpenAI Codex 编写并测试了脚本，脚本在本地运行，不调用模型。
+
+[View the synthetic sample / 查看合成样例](samples/pdf-manifest.md#english-walkthrough) · [Request a quote privately / 私密询价](https://docs.google.com/forms/d/e/1FAIpQLSfK-Nvmoy2nEWTbrg8WwssN9u4y6TGSiT0ow5KSJ6Dr5_sBNQ/viewform?usp=pp_url&entry.1151935546=PDF%20manifest%20review%20%2F%20PDF%20%E6%B8%85%E5%8D%95%E6%A0%B8%E5%AF%B9)
+
+Reply email required. Count and desired outcome optional. No files or customer data. 需求已预填，只需填写回复邮箱。PDF 数量和期望结果选填。请勿附文件或填写客户资料。
